@@ -1,0 +1,26 @@
+{
+  "rewrites": [
+    { "source": "/Menu_Carta_Charlaitos_Sabora.pdf", "destination": "/menu.html" }
+  ],
+  "headers": [
+    {
+      "source": "/Menu_Carta_Charlaitos_Sabora.pdf",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate, max-age=0" },
+        { "key": "CDN-Cache-Control", "value": "no-store" }
+      ]
+    },
+    {
+      "source": "/menu.html",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store, no-cache, must-revalidate, max-age=0" }
+      ]
+    },
+    {
+      "source": "/carta/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, must-revalidate" }
+      ]
+    }
+  ]
+}
